@@ -1,0 +1,53 @@
+name: Organize portfolio assets once
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  organize:
+    if: github.repository == 'Ricecake132/Portfolio' && github.actor == 'Ricecake132' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Move verified portfolio images and fonts and update local links
+        if: hashFiles('profile-header.svg') != ''
+        run: |
+          set -eu
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import hashlib, re, subprocess
+          root = Path(".")
+          sources = [Path("index.html"), Path("README.md")]
+          pages = {p: p.read_bytes() for p in sources}
+          media = {p: "fonts" if p.name.startswith("font-") else "images"
+                   for p in root.iterdir() if re.fullmatch(r"(?:photo|font)-[0-9a-f]{14}\.(?:jpg|png|webp|gif|ttf|woff2)", p.name)}
+          assert len(media) == 89
+          for p in media:
+              assert p.is_file() and not p.is_symlink()
+              assert hashlib.sha256(p.read_bytes()).hexdigest()[:14] == p.stem.split("-")[1]
+              assert p.name.encode() in pages[sources[0]]
+          for filename in ["profile-header.svg", "campus-survey.svg"]:
+              media[Path(filename)] = "readme"
+          names = {"photo-a58d9a76c98afa.webp": "changwon-news.webp",
+                   "photo-d10c612c94720b.webp": "autocad-terrain.webp",
+                   "photo-c984c3ce26710a.webp": "safe-reporter.webp"}
+          for old, folder in media.items():
+              new = Path("assets") / folder / names.get(old.name, old.name)
+              new.parent.mkdir(exist_ok=True, parents=True)
+              assert not new.exists()
+              subprocess.run(["git", "mv", str(old), str(new)], check=True)
+              for src in sources:
+                  pages[src] = pages[src].replace(old.name.encode(), str(new).encode())
+              assert any(str(new).encode() in content for content in pages.values())
+          for p, content in pages.items():
+              p.write_bytes(content)
+              for url in re.findall(rb'"(assets/[^"]+)"', content):
+                  assert Path(url.decode()).is_file()
+          assert Path("HankangKim_Academic_CV_KR_v22.pdf").exists()
+          PYTHON
+          git add -- README.md index.html
+          test "$(git diff --cached --name-only --diff-filter=ACMRT | wc -l)" -eq 93
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Group portfolio media in assets and update website and README paths"
+          git push origin HEAD:main
