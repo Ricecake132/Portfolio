@@ -214,11 +214,22 @@
 </td></tr>
 </table>
 
-### 15. [쿼드콥터 설계와 비행 시험](https://inews.kyungnam.ac.kr/bbs/view.html?idxno=39923)
+### 15. [쿼드콥터 설계와 비행 시험](https://ricecake132.github.io/Portfolio/#quadcopter)
 
 <table>
 <tr><td width="960">
-<p><strong>고교-대학 연계 쿼드콥터 실무 경진대회 장려상 · 2026년 11월</strong><br>고등학생과 대학생이 한 팀을 이뤄 드론을 설계하고 제작했습니다.<br>제작 과정과 문제 해결 방법을 발표하고, 장애물 통과와 제자리 비행, 지그재그 비행 과제를 수행했습니다.</p>
+<p><strong>고교-대학 연계 쿼드콥터 실무 경진대회 장려상 · 2026년 11월</strong><br>고등학생과 대학생이 한 팀을 이뤄 드론을 설계하고 제작했습니다. 직접 조립한 기체로 장애물 통과와 제자리 비행, 지그재그 비행 과제를 수행했습니다.</p>
+<p align="center"><a href="assets/images/quad-built.webp"><img src="assets/images/quad-built.webp" width="25%" alt="조립한 쿼드콥터와 중앙의 Pixhawk 비행제어기, 상단의 GPS 모듈"></a> &nbsp;<a href="assets/images/quad-model.webp"><img src="assets/images/quad-model.webp" width="61%" alt="기체 중심부의 적층 구조와 착륙 다리를 보여 주는 3D 모델"></a></p>
+<p><strong>조립한 기체와 3D 모델</strong><br>기체 중앙에 Pixhawk 비행제어기를 장착하고, GPS 모듈은 지지대 위에 배치했습니다.</p>
+</td></tr>
+<tr><td width="960">
+<p><strong>초기 스케치와 정면도</strong><br>스케치로 기체 외형을 구상했습니다. 정면도에서는 상판과 하판 사이의 간격과 착륙 다리의 높이를 볼 수 있습니다.</p>
+<p align="center"><a href="assets/images/quad-sketch.webp"><img src="assets/images/quad-sketch.webp" width="25%" alt="기체 외형과 착륙 다리의 배치를 구상한 초기 스케치"></a> &nbsp;<a href="assets/images/quad-front.webp"><img src="assets/images/quad-front.webp" width="53%" alt="기체 중앙의 상판과 하판, 지지대 높이를 보여 주는 정면도"></a></p>
+</td></tr>
+<tr><td width="960">
+<p><strong>평면도와 3D 와이어프레임</strong><br>평면도는 네 개의 암이 뻗는 방향과 모터의 위치를, 와이어프레임은 중앙 프레임과 착륙 다리의 연결 구조를 보여 줍니다.</p>
+<p align="center"><a href="assets/images/quad-top.webp"><img src="assets/images/quad-top.webp" width="34%" alt="기체 중심을 기준으로 네 개의 암과 모터 장착 위치를 나타낸 평면도"></a> &nbsp;<a href="assets/images/quad-wireframe.webp"><img src="assets/images/quad-wireframe.webp" width="45%" alt="상판과 하판, 지지대와 착륙 다리의 결합 구조를 나타낸 와이어프레임"></a></p>
+<p>대회에서는 기체 제작 과정과 문제 해결 방법을 발표했습니다. <a href="https://inews.kyungnam.ac.kr/bbs/view.html?idxno=39923">경남대학교 대회 결과</a></p>
 </td></tr>
 </table>
 
