@@ -103,6 +103,7 @@
 
 <table>
 <tr><td width="960">
+<p><strong>생성형 AI 고급 인재양성 최종 발표회 우수상</strong><br>경남대학교 RISE사업단 · 2025년</p>
 <p><strong>기획과 화면 설계</strong><br>남해경찰서 인턴으로 근무하며 외국인이 도난신고서 작성에 어려움을 겪는 모습을 봤습니다.<br>해외 신고서 양식을 비교한 뒤 Figma로 피해 물품과 사건 경위를 입력하는 화면을 설계했습니다.</p>
 <p align="center"><a href="assets/images/safe-reporter.webp"><img src="assets/images/safe-reporter.webp" width="31%" alt="Safe Reporter의 시작, 로그인, 메인 메뉴 디자인 시안"></a> &nbsp;<a href="assets/readme/v22-theft-items.webp"><img src="assets/readme/v22-theft-items.webp" width="31%" alt="웹 시제품의 통화 선택과 피해 물품 입력 양식"></a> &nbsp;<a href="assets/images/photo-0de747008ca515.jpg"><img src="assets/images/photo-0de747008ca515.jpg" width="31%" alt="웹 시제품의 사건 경위 입력 폼과 문장 미리보기"></a></p>
 </td></tr>
@@ -243,7 +244,8 @@
 
 <table>
 <tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-gci.png" width="35" alt=""></td><td width="890"><strong>도쿄대학교 마츠오 연구실 · GCI World 2026</strong> &nbsp;·&nbsp; 2026.09&nbsp;~&nbsp;현재<br>Python 데이터 분석과 머신러닝을 수강하고 있습니다.<br>GCI 과정의 Kaggle Home Credit 과제에서 상위 8%를 기록했습니다.</td></tr>
-<tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-codyssey.png" width="35" alt=""></td><td width="890"><strong>코디세이 AI 올인원 과정</strong> &nbsp;·&nbsp; 2026<br>SAP와 피지컬 AI를 배우는 교육과정에 선정됐습니다.</td></tr>
+<tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-codyssey.png" width="35" alt=""></td><td width="890"><strong>코디세이 AI 올인원 과정 교육생 선발</strong> &nbsp;·&nbsp; 2026<br>Python으로 프로그래밍하고 Git으로 협업하는 방법을 배웁니다.<br>팀 프로젝트에서는 데이터 분석과 머신러닝을 활용해 AI 서비스를 개발합니다.</td></tr>
+<tr><td width="68" align="center" valign="middle"><img src="assets/readme/kyungnam-emblem.svg" width="44" alt=""></td><td width="890"><strong>경남대학교 피지컬 AI 교육</strong> &nbsp;·&nbsp; 2026<br>센서로 주변 환경을 인식하고 AI의 판단에 따라 장치를 제어하는 원리를 배웁니다.</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/readme/pusan-emblem.svg" width="36" alt=""></td><td width="890"><strong>부산대학교 R-School · CSI: PNU &amp; NFS</strong> &nbsp;·&nbsp; 2025<br>법의학, DNA 분석과 현장 증거 감정 실무 과정을 이수했습니다.</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/images/photo-0669a57c69cad6.webp" width="35" alt=""></td><td width="890"><strong>경찰청 데이터 분석 교육</strong> &nbsp;·&nbsp; 2025<br>경찰청 자료와 유동인구를 활용해 범죄 유형별 위험지수를 설계했습니다.</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-factory-ai.webp" width="42" alt=""></td><td width="890"><strong>Smart Factory를 위한 인공지능 중급과정</strong> &nbsp;·&nbsp; 2021.09.13&nbsp;~&nbsp;2021.11.12<br>한국에이아이블록체인융합원에서 스마트팩토리 데이터 처리와 AI 실습 과정 160시간을 이수했습니다.</td></tr>
@@ -306,7 +308,7 @@
 | 2025 | **융합 일머리사관학교 경진대회 대상** · 경남대 RISE사업단 |
 | 2025 | **남해경찰서장 표창** · 우수 실습생 |
 | 2025 | **상반기 학생전문메이커 프로그램 우수상** |
-| 2025 | **생성형 AI 고급 인재양성 최종 발표회 우수상** · Safe Reporter · 경남대 RISE사업단 |
+| 2025 | **생성형 AI 고급 인재양성 최종 발표회 우수상** · [Safe Reporter](https://ricecake132.github.io/Portfolio/#theft-report) · 경남대 RISE사업단 |
 | 2023 | **창원지방검찰청 마산지청 범죄피해자지원센터 이사장 표창** |
 | 2022 | **스타트업 피칭 경진대회 장려상** · LINC 3.0 |
 | 2021 | **창업교육 우수성과 경진대회 총장상** · 스마트 호신키링 · 경남대학교 |
