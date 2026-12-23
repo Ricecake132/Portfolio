@@ -17,6 +17,7 @@
 <table>
 <tr><td width="960">
 <p><strong>뉴스 분석</strong><br>Python으로 지역별 기사 수를 집계해 최근 7일간의 보도량을 이전 4주의 주간 평균과 비교했습니다.<br>지역을 선택하면 주요 키워드와 관련 기사가 표시됩니다. 지도의 색은 기사를 검토할 순서를 나타냅니다.</p>
+<p><strong>CRIMELESS 팀장 · 경남 유니(UNI)-콘(CORN) 아이디어 발굴 경진대회 우수상</strong><br>경찰서 범죄예방 담당자와의 인터뷰를 바탕으로, 보도량이 늘어난 지역을 지도에서 찾고 관련 기사 원문을 확인하는 서비스를 기획했습니다.</p>
 <p align="center"><a href="assets/images/changwon-news.webp"><img src="assets/images/changwon-news.webp" width="66%" alt="AI 기반 공공안전 약신호 조기탐지 플랫폼 v0.20.3"></a></p>
 </td></tr>
 <tr><td width="960">
@@ -201,6 +202,34 @@
 </td></tr>
 </table>
 
+## 2026년 하반기 출품작
+
+### 14. [챙기고 · 항공 수하물 규정 확인 웹앱](https://github.com/He6venly/CWNU_SWDNA9)
+
+<table>
+<tr><td width="960">
+<p><strong>CWNU SW-DNA² 챌린지 기술상 · 프런트엔드 개발</strong><br>여행 짐 사진을 올리면 항공사별 기내 반입과 위탁 수하물 규정을 확인할 수 있는 웹앱입니다.<br>사진을 올리고 인식된 물품 정보를 수정하는 화면을 구현했습니다. 규정 판정 API를 연결해 물품별 결과를 카드로 보여 줍니다.</p>
+<p align="center"><a href="https://cheerful-sundae-3a0b77.netlify.app/"><img src="assets/readme/chaengigo.png" width="62%" alt="챙기고 첫 화면에서 사진으로 짐을 등록하고 항공사별 규정을 확인하는 과정"></a></p>
+<p align="center"><a href="https://cheerful-sundae-3a0b77.netlify.app/">웹앱 열기</a> &nbsp;·&nbsp; <a href="https://github.com/He6venly/CWNU_SWDNA9">팀 저장소</a> &nbsp;·&nbsp; <a href="https://github.com/He6venly/CWNU_SWDNA9/commit/250f343270fd0eaded1a3a845970a4f15109ccb1">프런트엔드 기여 내역</a></p>
+</td></tr>
+</table>
+
+### 15. [쿼드콥터 설계와 비행 시험](https://inews.kyungnam.ac.kr/bbs/view.html?idxno=39923)
+
+<table>
+<tr><td width="960">
+<p><strong>고교-대학 연계 쿼드콥터 실무 경진대회 장려상 · 2026년 11월</strong><br>고등학생과 대학생이 한 팀을 이뤄 드론을 설계하고 제작했습니다.<br>제작 과정과 문제 해결 방법을 발표하고, 장애물 통과와 제자리 비행, 지그재그 비행 과제를 수행했습니다.</p>
+</td></tr>
+</table>
+
+### 16. [이동식 롤탑 테이블](https://blog.naver.com/world3600/224516551239)
+
+<table>
+<tr><td width="960">
+<p><strong>유니버설 가구 디자인 개발 최종 발표회 장려상 · 2026년 12월</strong><br>경남대학교와 ㈜월드퍼니처의 산학협력 프로젝트에서 장애인과 비장애인이 함께 쓸 수 있는 가구를 설계했습니다.<br>필요한 곳으로 옮겨 펼쳐 쓸 수 있는 롤탑 테이블을 팀원들과 제작하고 시제품을 발표했습니다.</p>
+</td></tr>
+</table>
+
 ## 학력과 교육
 
 <table>
@@ -220,6 +249,7 @@
 ### 해외 교육·단기 연수
 
 <table>
+<tr><td width="68" align="center" valign="middle"><img src="assets/readme/japan.png" width="35" alt=""></td><td width="890"><strong>일본 외무성 JENESYS 한국청년방일단(대학생) 선발</strong> &nbsp;·&nbsp; 2026.12<br><a href="https://www.busan.kr.emb-japan.go.jp/itpr_ko/11_000001_00368.html">주부산일본국총영사관 모집</a> · 2027년 1월 13일부터 19일까지 방일 예정입니다.</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/images/photo-bc078831821152.webp" width="35" alt=""></td><td width="890"><strong>홍광과학기술대학</strong> &nbsp;·&nbsp; 2026.08<br>대만 타이중 · 언어문화 연수</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-yamaguchi.jpg" width="35" alt=""></td><td width="890"><strong>야마구치현립대학</strong> &nbsp;·&nbsp; 2025.06&nbsp;~&nbsp;2025.07<br>일본 야마구치 · 일본어·문화 연수</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/images/photo-f814184f508bd5.png" width="35" alt=""></td><td width="890"><strong>St Edmund’s Catholic School</strong> &nbsp;·&nbsp; 2016&nbsp;~&nbsp;2017<br>영국 포츠머스 · 중등과정</td></tr>
@@ -228,6 +258,7 @@
 ## 경력과 활동
 
 <table>
+<tr><td width="68" align="center" valign="middle"><img src="assets/readme/bpam.png" width="46" alt=""></td><td width="890"><strong>부산국제공연예술마켓(BPAM) 비파머즈 · 일본어·영어 통역</strong> &nbsp;·&nbsp; 2026.10.03&nbsp;~&nbsp;10.04<br>공연예술가와 기업 담당자, 해외 문화예술기관 관계자의 일대일 미팅을 주선했습니다.<br>미팅 현장에서 일본어와 영어로 통역했습니다. <a href="https://www.bpam.kr/board/newsko/read/67">비파머즈 안내</a></td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/images/photo-0669a57c69cad6.webp" width="35" alt=""></td><td width="890"><strong>남해경찰서 청문감사인권계 인턴</strong> &nbsp;·&nbsp; 2025.07&nbsp;~&nbsp;2025.11<br>정보공개 청구와 고소·고발장 작성을 보조하고 과태료 및 행정처분 업무를 지원했습니다.<br>우수 실습생으로 남해경찰서장 표창을 받았습니다.</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/images/photo-1f4ce9a624876b.webp" width="35" alt=""></td><td width="890"><strong>대한민국 공군 제35전대 군견병·분대장</strong> &nbsp;·&nbsp; 2023.04&nbsp;~&nbsp;2025.01<br>군견과 함께 항공기와 행사장을 점검하고 국제행사 50여 건의 안전 업무를 지원했습니다.<br>경찰특공대와 합동훈련에 참여했습니다.</td></tr>
 <tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-makers.webp" width="35" alt=""></td><td width="890"><strong>경남대학교 3D창의공작센터 학생전문메이커</strong> &nbsp;·&nbsp; 2021.05&nbsp;~&nbsp;2022.12<br>외부 의뢰 시제품을 설계·제작하고 3D 프린터와 레이저 커팅기 사용법을 교육했습니다. <a href="https://ricecake132.github.io/Portfolio/#cad-works">설계 작업</a></td></tr>
@@ -250,19 +281,24 @@
 ### 봉사활동
 
 <table>
-<tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-volunteer.svg" width="35" alt=""></td><td width="890"><strong>1365 인증 봉사활동 13회 · 64시간</strong> &nbsp;·&nbsp; 2022.10.06&nbsp;~&nbsp;2026.02.27</td></tr>
+<tr><td width="68" align="center" valign="middle"><img src="assets/readme/v22-volunteer.svg" width="35" alt=""></td><td width="890"><strong>1365 인증 봉사활동 16회 · 79시간</strong> &nbsp;·&nbsp; 2022.10.06&nbsp;~&nbsp;2026.10.04</td></tr>
 </table>
 
 | 기관 및 활동 | 횟수 | 시간 |
 |:---|---:|---:|
+| **부산문화재단**<br>부산국제공연예술마켓 사전교육 2시간, 행사 운영 지원·통역 13시간 | 3회 | 15시간 |
 | **한국법무보호복지공단 경남지부**<br>사무행정 보조 | 4회 | 16시간 |
 | **경상남도자원봉사센터**<br>행사 지원, 흔들의자 제작, 봉사 교육 | 6회 | 32시간 |
 | **마산함안의령범죄피해자지원센터**<br>피해자 보호·지원 제도 홍보, 유공자 표창 행사 지원 | 3회 | 16시간 |
 
 ## 수상과 표창
 
-| 연도 | 수상·표창 내역 |
+| 연도 | 수상·표창 내역 · 총 13건 |
 |:---:|:---|
+| 2026 | **제2회 유니버설 가구 디자인 개발 최종 발표회 장려상**<br>[이동식 롤탑 테이블](https://blog.naver.com/world3600/224516551239) · 경남대학교·㈜월드퍼니처 |
+| 2026 | **고교-대학 연계 차세대 미래차 및 UAM 쿼드콥터 실무 경진대회 장려상**<br>[경남대학교 지역교육지원센터장상](https://www.hansbiz.co.kr/news/articleView.html?idxno=889750) |
+| 2026 | **경남 앵커사업단 연계 유니(UNI)-콘(CORN) 아이디어 발굴 경진대회 우수상**<br>CRIMELESS · 지역 뉴스 보도량 변화 분석 서비스 |
+| 2026 | **CWNU SW-DNA² 챌린지 대학생 AI·SW 경진대회 기술상**<br>[챙기고](https://github.com/He6venly/CWNU_SWDNA9) · 국립창원대학교 SW중심대학사업단 |
 | 2026 | **G-STAR 글로컬 대장정 최우수상** · 한국창업교육협의회장상 |
 | 2025 | **융합 일머리사관학교 경진대회 대상** · 경남대 RISE사업단 |
 | 2025 | **남해경찰서장 표창** · 우수 실습생 |
