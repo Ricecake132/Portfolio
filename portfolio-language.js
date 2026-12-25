@@ -682,7 +682,7 @@
   "남해경찰서 청문감사인권계 인턴": "Intern, Audit and Human Rights Unit · Namhae Police Station",
   "정보공개 청구와 고소·고발장 작성 보조, 과태료·행정처분 업무 지원 · 우수 실습생 표창": "Assisted with information requests, criminal complaints, fines and administrative actions · Commended for outstanding internship performance",
   "공군 제35전대 군견병·분대장": "Military dog handler and squad leader · 35th Group, Republic of Korea Air Force",
-  "군견과 함께 항공기·행사장 안전 점검 · 국제행사 50여 건 지원 · 경찰특공대 합동훈련": "Conducted K-9 security checks of aircraft and venues, supported about 50 international events and trained with police tactical units",
+  "대통령 전용기 경호 및 해외귀빈 수송임무 전담": "Dedicated to presidential aircraft security and transport missions for foreign dignitaries",
   "경남대학교 3D창의공작센터 학생전문메이커": "Student maker specialist · 3D Creative Workshop, Kyungnam University",
   "외부 의뢰 시제품 설계·제작, 3D 프린터와 레이저 커팅기 운용, 초보자 교육": "Designed and built prototypes for external clients, operated 3D printers and laser cutters, and trained beginners",
   "3D 설계 작업 보기 ↗": "View 3D design projects ↗",
