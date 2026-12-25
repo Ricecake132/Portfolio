@@ -657,7 +657,7 @@
   "코디세이 AI 올인원 과정 교육생 선발": "Selected for the Codyssey AI All-in-One Program",
   "Python 프로그래밍과 Git 협업 · 데이터 분석과 머신러닝 · 팀 단위 AI 서비스 개발": "Python and Git collaboration · Data analysis and machine learning · Team projects building AI services",
   "경남대학교 피지컬 AI 교육": "Physical AI training · Kyungnam University",
-  "센서 데이터 전처리, 장비 이상 탐지 및 경보 체계 개선 등 프로젝트 기반의 피지컬 AI 실무 교육에 참여하고 있습니다.": "Participating in project-based Physical AI training focused on sensor data preprocessing, equipment anomaly detection, and alarm system improvement.",
+  "센서 데이터 전처리·장비 이상 탐지·경보 체계 개선 프로젝트 실습": "Hands-on project: sensor data preprocessing, equipment anomaly detection and alarm system improvement",
   "부산대학교 R-School · CSI: PNU & NFS": "R-School · CSI: PNU & NFS, Pusan National University",
   "법의학·DNA 분석·현장 증거 감정 실무 이수": "Completed practical training in forensic medicine, DNA analysis and crime scene evidence examination",
   "경찰청 데이터 분석 교육": "Data analysis training · Korean National Police Agency",
